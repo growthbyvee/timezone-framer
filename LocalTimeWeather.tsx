@@ -1,3 +1,9 @@
+/**
+ * Component override for displaying copyright information with customizable text and options.
+ * *from growthbyvee*
+ * [License](https://www.github.com/growthbyvee)
+ */
+
 import * as React from "react"
 import { addPropertyControls, ControlType } from "framer"
 import { useEffect, useState } from "react"
